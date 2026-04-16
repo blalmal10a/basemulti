@@ -59,7 +59,7 @@
     "dotenv": "^16.4.5",
     "emoji-mart": "^5.6.0",
     "holy-loader": "^2.3.1",
-    "hono": "^4.6.12",
+    "hono": "^4.12.14",
     "iron-session": "^8.0.3",
     "knex-cloudflare-d1": "^0.2.1",
     "lodash": "^4.17.21",
